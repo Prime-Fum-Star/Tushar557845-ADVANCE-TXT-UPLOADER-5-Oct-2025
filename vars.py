@@ -3,6 +3,6 @@
 
 from os import environ
 
-API_ID = int(environ.get("API_ID", "25645046")) #Replace with your api id
-API_HASH = environ.get("API_HASH", "568c366b5573c5c349f0f0f25c3a4ccd") #Replace with your api hash
+API_ID = int(environ.get("API_ID", "35258110")) #Replace with your api id
+API_HASH = environ.get("API_HASH", "fd49b258ea1ce7ba8c1fc453229d92ad") #Replace with your api hash
 BOT_TOKEN = environ.get("BOT_TOKEN", "") #Replace with your bot token
