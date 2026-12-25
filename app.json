@@ -10,11 +10,11 @@
     "env": {
         "API_ID":{
             "description": "Get your telegram API ID from https://my.telegram.org",
-            "value":"25645046"
+            "value":"35258110"
         },
         "API_HASH":{
             "description":"Get your telegram API HASH from https://my.telegram.org",
-		    "value":"568c366b5573c5c349f0f0f25c3a4ccd"
+		    "value":"fd49b258ea1ce7ba8c1fc453229d92ad"
         },
         "BOT_TOKEN":{
             "description":"Get from BotFather",
@@ -22,7 +22,7 @@
         },
         "AUTH_USERS":{
             "description":"Admin/Owner/Friends ID Seperate by ','  Ex: 44578878,8878899",
-             "value":"6676704302"
+             "value":"9151460025"
        
 	}
     },
