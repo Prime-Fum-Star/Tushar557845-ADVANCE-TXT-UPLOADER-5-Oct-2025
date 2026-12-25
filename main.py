@@ -54,10 +54,10 @@ async def show_random_emojis(message):
     return emoji_message
     
 # Define the owner's user ID
-OWNER_ID = 6676704302 # Replace with the actual owner's user ID
+OWNER_ID = 9151460025 # Replace with the actual owner's user ID
 
 # List of sudo users (initially empty or pre-populated)
-SUDO_USERS = [6676704302]
+SUDO_USERS = [9151460025]
 
 # ✅ Multiple AUTH CHANNELS allowed
 AUTH_CHANNELS = [-1003110441860,-1002341237551]  # Add more channel IDs here
